@@ -67,7 +67,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@type": "HardwareStore",
   "@id": "https://www.nacionalmateriaiseletricos.com.br/#localbusiness",
   "name": "Nacional Materiais Elétricos",
-  "description": "Loja de materiais elétricos em Campo Mourão - PR: cabos, disjuntores, iluminação, automação, ferramentas e infraestrutura elétrica com estoque local e entrega rápida.",
+  "description": "Loja de materiais elétricos em Campo Mourão - PR: cabos, disjuntores, iluminação, automação, ferramentas e infraestrutura elétrica com estoque local e entrega rápida. Duas lojas para melhor atender você.",
   "url": "https://www.nacionalmateriaiseletricos.com.br/",
   "logo": "https://www.nacionalmateriaiseletricos.com.br/img/logo-nacional.png",
   "image": "https://www.nacionalmateriaiseletricos.com.br/img/fachada.jpg",
@@ -86,6 +86,26 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
     { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
   ],
+  "department": [
+    {
+      "@type": "HardwareStore",
+      "name": "Nacional Materiais Elétricos — Loja 2",
+      "telephone": "+554435250000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Manoel M. Camargo, 710",
+        "addressLocality": "Campo Mourão",
+        "addressRegion": "PR",
+        "postalCode": "87300-000",
+        "addressCountry": "BR"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": -24.0500, "longitude": -52.3810 },
+      "openingHoursSpecification": [
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "18:00" },
+        { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+      ]
+    }
+  ],
   "areaServed": ["Campo Mourão", "Região da COMCAM", "Paraná"],
   "sameAs": [
     "https://www.instagram.com/nacionalmateriaiseletricos",
@@ -103,7 +123,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type": "Question",
       "name": "Onde encontrar materiais elétricos em Campo Mourão?",
-      "acceptedAnswer": { "@type": "Answer", "text": "A Nacional Materiais Elétricos fica em Campo Mourão - PR e possui o maior estoque local da região: cabos, disjuntores, iluminação, automação, ferramentas e infraestrutura elétrica, com atendimento técnico especializado." }
+      "acceptedAnswer": { "@type": "Answer", "text": "A Nacional Materiais Elétricos possui duas lojas em Campo Mourão - PR: a matriz na Av. Capitão Índio Bandeira e a Loja 2 na Av. Manoel M. Camargo, 710. Maior estoque local da região em cabos, disjuntores, iluminação, automação, ferramentas e infraestrutura elétrica, com atendimento técnico especializado." }
     },
     {
       "@type": "Question",
@@ -388,14 +408,20 @@ button{font-family:inherit;cursor:pointer;border:0;background:none}
 .faq-item[open] summary svg{transform:rotate(45deg)}
 .faq-item .faq-body{padding:0 var(--space-5) var(--space-5);color:var(--neutral-600);font-size:var(--text-sm);line-height:1.7}
 
-/* ---------- Mapa ---------- */
-.map-wrap{display:grid;gap:var(--space-6)}
-.map-info h3{font-family:var(--font-display);font-weight:700;font-size:var(--text-h3);color:var(--neutral-900);margin-bottom:var(--space-3)}
-.map-info ul{display:grid;gap:var(--space-3);font-size:var(--text-sm)}
-.map-info li{display:flex;gap:10px;align-items:flex-start;color:var(--neutral-600)}
-.map-info li svg{flex-shrink:0;color:var(--secondary-600);margin-top:2px}
-.map-frame{border:0;width:100%;height:340px;border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)}
-@media(min-width:1024px){.map-wrap{grid-template-columns:380px 1fr;align-items:start}.map-frame{height:420px}}
+/* ---------- Mapa / Lojas ---------- */
+.stores-grid{display:grid;gap:var(--space-5);margin-bottom:var(--space-6)}
+@media(min-width:640px){.stores-grid{grid-template-columns:repeat(2,1fr)}}
+.store-card{background:#fff;border:1px solid var(--neutral-200);border-radius:var(--radius-lg);padding:var(--space-5)}
+.store-label{display:inline-block;font-family:var(--font-display);font-weight:700;font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.06em;background:var(--primary-500);color:#fff;padding:4px 10px;border-radius:4px;margin-bottom:var(--space-3)}
+.store-label-2{background:var(--secondary-500)}
+.store-card h3{font-family:var(--font-display);font-weight:700;font-size:var(--text-h3);color:var(--neutral-900);margin-bottom:var(--space-3)}
+.store-card ul{display:grid;gap:var(--space-3);font-size:var(--text-sm)}
+.store-card li{display:flex;gap:10px;align-items:flex-start;color:var(--neutral-600)}
+.store-card li svg{flex-shrink:0;color:var(--secondary-600);margin-top:2px}
+.btn-link{display:inline-flex;align-items:center;gap:4px;font-family:var(--font-display);font-weight:600;font-size:var(--text-sm);color:var(--primary-500);text-decoration:none}
+.btn-link:hover{color:var(--primary-700);text-decoration:underline}
+.map-frame-full{border:0;width:100%;height:340px;border-radius:var(--radius-lg);box-shadow:var(--shadow-sm)}
+@media(min-width:1024px){.map-frame-full{height:420px}}
 
 /* ---------- Rodapé ---------- */
 .footer{background:var(--primary-900);color:var(--primary-100);font-size:var(--text-sm)}
@@ -438,7 +464,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ============ TOPBAR ============ -->
 <div class="topbar">
   <div class="container">
-    <span>⚡ Estoque local e entrega rápida em Campo Mourão e região</span>
+    <span>⚡ 2 lojas em Campo Mourão · Estoque local e entrega rápida na região</span>
     <span>Seg–Sex 8h às 18h · Sáb 8h às 12h · <a href="tel:+554435250000" data-track="phone">(44) 3525-0000</a></span>
   </div>
 </div>
@@ -770,7 +796,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h2 class="section-title" id="faq-title">Perguntas e respostas</h2>
     <p class="section-desc">Tudo o que você precisa saber antes de comprar seus materiais elétricos em Campo Mourão.</p>
     <div class="faq-list reveal" style="text-align:left">
-      <details class="faq-item"><summary>Onde encontrar materiais elétricos em Campo Mourão?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">A Nacional Materiais Elétricos fica em Campo Mourão - PR e possui o maior estoque local da região: cabos, disjuntores, iluminação, automação, ferramentas e infraestrutura elétrica, com atendimento técnico especializado.</div></details>
+      <details class="faq-item"><summary>Onde encontrar materiais elétricos em Campo Mourão?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">A Nacional Materiais Elétricos possui duas lojas em Campo Mourão - PR: a matriz na Av. Capitão Índio Bandeira e a Loja 2 na Av. Manoel M. Camargo, 710. Maior estoque local da região em cabos, disjuntores, iluminação, automação, ferramentas e infraestrutura elétrica, com atendimento técnico especializado.</div></details>
       <details class="faq-item"><summary>Vocês entregam na região?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Sim. Trabalhamos com entrega rápida em Campo Mourão e em toda a região da COMCAM. Consulte prazos e condições pelo WhatsApp.</div></details>
       <details class="faq-item"><summary>O que é o Clube do Eletricista?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">É o programa de relacionamento da Nacional para eletricistas profissionais, com ofertas exclusivas, promoções semanais, condições especiais, lançamentos em primeira mão e eventos. O cadastro é gratuito.</div></details>
       <details class="faq-item"><summary>Quais marcas vocês trabalham?<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></summary><div class="faq-body">Trabalhamos com as principais marcas do mercado: WEG, Schneider Electric, Intelbras, Prysmian, Tramontina, Siemens, Tigre, Steck e outras.</div></details>
@@ -784,24 +810,41 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="section" id="contato" aria-labelledby="map-title">
   <div class="container">
     <span class="eyebrow">Onde estamos</span>
-    <h2 class="section-title" id="map-title">Visite nossa loja em Campo Mourão</h2>
-    <div class="map-wrap reveal">
-      <div class="map-info">
+    <h2 class="section-title" id="map-title">Duas lojas em Campo Mourão para melhor atender você</h2>
+    <div class="stores-grid reveal">
+
+      <div class="store-card">
+        <span class="store-label">Loja 1 — Matriz</span>
         <h3>Nacional Materiais Elétricos</h3>
         <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Av. Capitão Índio Bandeira, 0000 · Centro · Campo Mourão - PR · CEP 87300-000</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>Segunda a sexta: 8h às 18h · Sábado: 8h às 12h</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Av. Capitão Índio Bandeira, 0000<br>Centro · Campo Mourão - PR · CEP 87300-000</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>Seg–Sex: 8h às 18h · Sáb: 8h às 12h</li>
           <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+554435250000" data-track="phone">(44) 3525-0000</a></li>
         </ul>
-        <div style="display:grid;gap:12px;margin-top:24px">
-          <a class="btn btn-whatsapp" href="https://wa.me/5544999990000" target="_blank" rel="noopener" data-track="whatsapp" data-origin="mapa">Chamar no WhatsApp</a>
-          <a class="btn btn-outline" style="color:var(--primary-500);box-shadow:inset 0 0 0 2px var(--primary-500)" href="https://www.google.com/maps/dir/?api=1&destination=Nacional+Materiais+Elétricos+Campo+Mourão" target="_blank" rel="noopener">Como chegar</a>
+        <div style="display:grid;gap:12px;margin-top:20px">
+          <a class="btn btn-whatsapp" style="font-size:var(--text-sm)" href="https://wa.me/5544999990000" target="_blank" rel="noopener" data-track="whatsapp" data-origin="mapa-loja1">WhatsApp Loja 1</a>
+          <a class="btn-link" href="https://www.google.com/maps/dir/?api=1&destination=Nacional+Materiais+Elétricos+Campo+Mourão" target="_blank" rel="noopener">Como chegar →</a>
         </div>
       </div>
-      <iframe class="map-frame" loading="lazy" title="Mapa: Nacional Materiais Elétricos em Campo Mourão - PR"
-        src="https://www.google.com/maps?q=Nacional+Materiais+El%C3%A9tricos+Campo+Mour%C3%A3o+PR&output=embed"
-        referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+
+      <div class="store-card">
+        <span class="store-label store-label-2">Loja 2</span>
+        <h3>Nacional Materiais Elétricos</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Av. Manoel M. Camargo, 710<br>Campo Mourão - PR · CEP 87300-000</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>Seg–Sex: 8h às 18h · Sáb: 8h às 12h</li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><a href="tel:+554435250000" data-track="phone">(44) 3525-0000</a></li>
+        </ul>
+        <div style="display:grid;gap:12px;margin-top:20px">
+          <a class="btn btn-whatsapp" style="font-size:var(--text-sm)" href="https://wa.me/5544999990000" target="_blank" rel="noopener" data-track="whatsapp" data-origin="mapa-loja2">WhatsApp Loja 2</a>
+          <a class="btn-link" href="https://www.google.com/maps/dir/?api=1&destination=Av+Manoel+M+Camargo+710+Campo+Mourão+PR" target="_blank" rel="noopener">Como chegar →</a>
+        </div>
+      </div>
+
     </div>
+    <iframe class="map-frame-full reveal" loading="lazy" title="Mapa: Nacional Materiais Elétricos em Campo Mourão - PR"
+      src="https://www.google.com/maps?q=Nacional+Materiais+El%C3%A9tricos+Campo+Mour%C3%A3o+PR&output=embed"
+      referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
   </div>
 </section>
 
@@ -840,10 +883,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
     </div>
     <div>
-      <h4>Contato</h4>
+      <h4>Nossas Lojas</h4>
       <ul>
-        <li>Av. Capitão Índio Bandeira, 0000<br>Centro · Campo Mourão - PR</li>
-        <li>Seg–Sex: 8h às 18h<br>Sáb: 8h às 12h</li>
+        <li><strong style="color:#fff">Loja 1 — Matriz</strong><br>Av. Capitão Índio Bandeira, 0000<br>Centro · Campo Mourão - PR</li>
+        <li style="margin-top:12px"><strong style="color:#fff">Loja 2</strong><br>Av. Manoel M. Camargo, 710<br>Campo Mourão - PR</li>
+        <li style="margin-top:12px">Seg–Sex: 8h às 18h<br>Sáb: 8h às 12h</li>
         <li><a href="tel:+554435250000" data-track="phone">(44) 3525-0000</a></li>
         <li><a href="https://wa.me/5544999990000" data-track="whatsapp" data-origin="footer-link" target="_blank" rel="noopener">WhatsApp: (44) 9 9999-0000</a></li>
       </ul>
