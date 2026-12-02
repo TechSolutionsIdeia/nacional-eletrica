@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Materiais Elétricos em Campo Mourão | Nacional Materiais Elétricos</title>
+<meta name="description" content="Nacional Materiais Elétricos: 2 lojas em Campo Mourão com fios, disjuntores, iluminação, chuveiros, motores e tudo para sua obra. Orçamento pelo WhatsApp e Clube do Eletricista com ofertas toda semana.">
+<meta name="theme-color" content="#11123A">
+<meta property="og:title" content="Nacional Materiais Elétricos — Campo Mourão">
+<meta property="og:description" content="Tudo em material elétrico e iluminação, em 2 lojas. Orçamento pelo WhatsApp.">
+<meta property="og:image" content="img/gmn/loja1-fachada.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,700;0,900;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ElectricalSupplyStore",
+  "name": "Nacional Materiais Elétricos",
+  "slogan": "Iluminando o seu caminho!",
+  "url": "https://nacionalmateriaiseletricos.com.br",
+  "telephone": "+55-44-3525-6668",
+  "image": "img/gmn/loja1-fachada.jpg",
+  "areaServed": "Campo Mourão - PR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Capitão Índio Bandeira, 2261 - Centro",
+    "addressLocality": "Campo Mourão",
+    "addressRegion": "PR",
+    "postalCode": "87300-005",
+    "addressCountry": "BR"
+  },
+  "geo": {"@type":"GeoCoordinates","latitude":-24.0458,"longitude":-52.3838},
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"18:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"12:00"}
+  ]
+}
+</script>
+<style>
+:root{
+  --indigo:#3F429A; --indigo-900:#1A1C52; --indigo-950:#11123A;
+  --verde:#00A859; --amarelo:#FFE600; --amarelo-txt:#1E2060;
+  --claro:#F5F6FB; --texto:#1B1D3A; --muted:#5B5E80;
+  --wa:#25D366;
+  --r:18px;
+  --display:'Archivo',system-ui,sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--texto);background:var(--claro);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* ---------- topo: barra institucional ---------- */
+.topo{background:var(--indigo-900);color:#fff;padding:10px 0;position:relative;z-index:3}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.topo .local{font:700 11.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#C4C7EC;display:inline-flex;align-items:center;gap:8px}
+.topo .local i{width:7px;height:7px;border-radius:50%;background:var(--verde)}
+.topo nav{display:none}
+.topo a.tel{font:700 13px/1 var(--body);color:#fff;text-decoration:none;white-space:nowrap}
+
+/* ---------- hero institucional: só a marca ---------- */
+.hero{position:relative;background:#fff;color:var(--indigo-900);padding:44px 0 0;overflow:hidden;text-align:center}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(63,66,154,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(63,66,154,.06) 1px,transparent 1px);background-size:32px 32px;-webkit-mask-image:radial-gradient(70% 60% at 50% 40%,#000 20%,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 40%,#000 20%,transparent 75%);pointer-events:none}
+.hero::after{content:"";position:absolute;left:50%;top:22%;width:min(120vw,900px);height:340px;transform:translateX(-50%);background:radial-gradient(50% 50% at 50% 50%,rgba(255,230,0,.22),rgba(0,168,89,.06) 55%,transparent 72%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero .kicker{margin:0;color:var(--muted)}
+.marca{position:relative;margin:22px auto 0;max-width:640px;font-size:0;line-height:0}
+.marca img{width:100%;height:auto;animation:entra 1s cubic-bezier(.2,.7,.2,1) both}
+/* brilho que atravessa a logo (máscara = a própria logo) */
+.marca .brilho{position:absolute;inset:0;-webkit-mask:url(img/logo-grande.webp) center/100% 100% no-repeat;mask:url(img/logo-grande.webp) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.9) 50%,transparent 58%);background-size:260% 100%;background-position:100% 0;animation:brilho 2.6s 1s ease-in-out both}
+/* a seta verde da logo "ilumina o caminho": um raio sai da ponta */
+.marca::after{content:"";position:absolute;left:calc(100% - 2px);top:calc(40.5% - 1.5px);width:60vw;height:3px;background:linear-gradient(90deg,var(--verde),rgba(0,168,89,0));transform-origin:left;animation:raio 1.2s .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes entra{from{opacity:0;transform:scale(.94);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes brilho{from{background-position:100% 0}to{background-position:-60% 0}}
+@keyframes raio{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
+.slogan{margin-top:22px;font:italic 900 clamp(22px,6.4vw,34px)/1.1 var(--display);color:var(--indigo-900);text-transform:uppercase;letter-spacing:-.01em}
+.slogan mark{background:linear-gradient(180deg,transparent 60%,var(--amarelo) 60%);color:inherit;padding:0 4px}
+.hero p.sub{margin:12px auto 0;font-size:16px;color:var(--muted);max-width:520px}
+.hero p.sub b{color:var(--indigo-900)}
+.botoes{display:grid;gap:12px;margin:26px auto 0;max-width:420px}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:58px;padding:16px 22px;border:0;border-radius:14px;background:var(--amarelo);color:var(--amarelo-txt);font:900 17px/1.1 var(--display);text-transform:uppercase;letter-spacing:.01em;text-decoration:none;cursor:pointer;box-shadow:0 10px 0 -2px #C2AE00,0 18px 30px -10px rgba(255,230,0,.45);transition:transform .15s ease,box-shadow .15s ease}
+.cta:active{transform:translateY(4px);box-shadow:0 5px 0 -2px #C2AE00}
+.cta svg{width:22px;height:22px;flex:none}
+.cta-2{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;border:1.5px solid #D5D8EE;color:var(--indigo-900);font:800 15px/1 var(--body);text-decoration:none;background:#fff}
+.cta-2 b{color:var(--verde)}
+.listras{margin-top:48px;height:8px;background:linear-gradient(90deg,var(--verde) 0 50%,var(--indigo) 50% 100%)}
+
+/* ---------- faixa de serviços ---------- */
+.faixa{background:var(--amarelo);color:var(--amarelo-txt);padding:14px 0;overflow:hidden}
+.faixa ul{list-style:none;display:flex;gap:10px 18px;flex-wrap:wrap;justify-content:center;font:800 13.5px/1.2 var(--body)}
+.faixa li{display:inline-flex;align-items:center;gap:7px}
+.faixa li svg{width:17px;height:17px}
+
+/* ---------- seções ---------- */
+section{padding:52px 0}
+.kicker{font:800 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--verde);margin-bottom:10px}
+h2{font:italic 900 clamp(28px,7.5vw,44px)/1.02 var(--display);text-transform:uppercase;letter-spacing:-.01em;color:var(--indigo-900)}
+h2 mark{background:linear-gradient(180deg,transparent 58%,var(--amarelo) 58%);color:inherit;padding:0 2px}
+.lead{margin-top:12px;color:var(--muted);font-size:16px;max-width:580px}
+
+/* categorias */
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+/* o ícone "abre" e vira a foto do produto quando o card entra na tela (classe .vivo pelo script) */
+.cat{position:relative;overflow:hidden;min-height:224px;background:#fff;border-radius:16px;padding:16px 14px 14px;text-decoration:none;display:flex;flex-direction:column;gap:8px;box-shadow:0 1px 0 rgba(26,28,82,.06),0 8px 24px -16px rgba(26,28,82,.3);border:1.5px solid transparent;transition:border-color .15s,transform .15s;isolation:isolate}
+.cat:hover{border-color:var(--verde);transform:translateY(-2px)}
+.cat .prod{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;clip-path:circle(21px at 35px 37px);transform:scale(1.25);transition:clip-path .9s cubic-bezier(.7,0,.2,1),transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.cat::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(17,18,58,0) 30%,rgba(17,18,58,.65) 62%,rgba(17,18,58,.96) 100%);opacity:0;transition:opacity .6s .3s}
+.cat .ic{width:42px;height:42px;border-radius:12px;background:var(--indigo);display:grid;place-items:center;transition:transform .45s cubic-bezier(.6,0,.4,1),opacity .3s}
+.cat .ic svg{width:22px;height:22px;stroke:var(--amarelo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cat h3{margin-top:auto;font:800 15px/1.2 var(--body);color:var(--indigo-900);transition:color .4s}
+.cat p{font-size:12.5px;color:var(--muted);line-height:1.35;max-height:60px;overflow:hidden;transition:max-height .5s .2s,opacity .3s}
+.cat.vivo .prod{clip-path:circle(150% at 35px 37px);transform:scale(1)}
+.cat.vivo::after{opacity:1}
+.cat.vivo .ic{transform:scale(0) rotate(-90deg);opacity:0}
+.cat.vivo h3{color:#fff}
+.cat.vivo p{max-height:0;opacity:0}
+.cats-nota{margin-top:14px;font-size:14px;color:var(--muted);text-align:center}
+.cats-nota a{color:var(--indigo);font-weight:700}
+
+/* showroom */
+.showroom{background:var(--indigo-950);color:#fff;padding:0;overflow:hidden}
+.showroom .wrap.split{padding:0;max-width:none}
+.showroom .foto{position:relative;height:340px}
+.showroom .foto img{width:100%;height:100%;object-fit:cover;object-position:center 30%;-webkit-mask-image:linear-gradient(180deg,#000 35%,transparent 100%);mask-image:linear-gradient(180deg,#000 35%,transparent 100%)}
+.showroom .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,18,58,.15) 0%,transparent 30%,rgba(17,18,58,.6) 75%,var(--indigo-950) 100%)}
+.showroom .txt{padding:0 20px 52px;margin-top:-60px;position:relative}
+.showroom h2{color:#fff}
+.showroom .lead{color:#C4C7EC}
+.lista{list-style:none;margin-top:18px;display:grid;gap:10px}
+.lista li{display:flex;gap:10px;align-items:flex-start;font-size:15px;color:#E3E5FA}
+.lista li::before{content:"";flex:none;margin-top:6px;width:10px;height:10px;border-radius:3px;background:var(--amarelo);transform:rotate(45deg)}
+.showroom .cta{margin-top:24px}
+
+/* marcas */
+.marcas{padding:34px 0;background:#fff}
+.marcas p{text-align:center;font:700 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.trilho{margin-top:16px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.trilho span{font:800 14px/1 var(--display);color:var(--indigo);border:1.5px solid #DADCF0;border-radius:999px;padding:9px 14px}
+
+/* clube */
+.clube{background:var(--indigo-900);color:#fff;position:relative;overflow:hidden}
+.clube h2{color:#fff}
+.clube .lead{color:#C4C7EC}
+.eletricista{margin:26px auto 0;max-width:420px;position:relative}
+.eletricista img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:22px;border:3px solid rgba(255,230,0,.55);box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.eletricista figcaption{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;background:var(--amarelo);color:var(--amarelo-txt);font:900 13px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;padding:10px 14px;border-radius:999px;box-shadow:0 8px 20px -6px rgba(0,0,0,.5)}
+.eletricista figcaption svg{width:15px;height:15px}
+.beneficios{display:grid;gap:12px;margin-top:28px}
+.ben{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px}
+.ben .num{flex:none;width:36px;height:36px;border-radius:50%;background:var(--amarelo);color:var(--amarelo-txt);font:900 16px/36px var(--display);text-align:center}
+.ben.destaque{border-color:var(--amarelo);background:rgba(255,230,0,.08)}
+.ben h3{font:800 16px/1.25 var(--body)}
+.ben p{font-size:14.5px;color:#C4C7EC;margin-top:3px}
+.entrar{margin-top:28px;background:#fff;color:var(--texto);border-radius:22px;padding:24px 20px;box-shadow:0 20px 50px -24px rgba(0,0,0,.6);border-top:6px solid var(--amarelo)}
+.entrar h3{font:italic 900 24px/1.05 var(--display);text-transform:uppercase;color:var(--indigo-900)}
+.entrar p{font-size:15px;color:var(--muted);margin:8px 0 20px}
+
+/* lojas */
+.lojas{display:grid;gap:14px;margin-top:26px}
+.loja{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 8px 24px -16px rgba(26,28,82,.35)}
+.loja img{width:100%;height:210px;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,#000 45%,transparent 100%);mask-image:linear-gradient(180deg,#000 45%,transparent 100%)}
+.loja div{margin-top:-46px;position:relative}
+.loja div{padding:16px 18px 18px}
+.loja h3{font:italic 900 19px/1.1 var(--display);text-transform:uppercase;color:var(--indigo-900)}
+.loja p{font-size:14.5px;color:var(--muted);margin-top:6px}
+.loja a{display:inline-block;margin-top:10px;font:700 14px/1 var(--body);color:var(--verde);text-decoration:none}
+
+.dentro{display:flex;gap:10px;margin:18px -20px 0;padding:0 20px 6px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.dentro figure{flex:0 0 72%;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5}
+.dentro img{width:100%;height:100%;object-fit:cover}
+
+
+/* final */
+.final{background:var(--indigo-950);color:#fff;text-align:center;padding:56px 0 110px}
+.final h2{color:#fff}
+.final h2 em{color:var(--amarelo);font-style:italic}
+.final .lead{color:#C4C7EC;margin:12px auto 0}
+.final .cta{margin:26px auto 0;max-width:420px}
+.rodape{margin-top:44px;padding-top:26px;border-top:1px solid rgba(255,255,255,.1);font-size:13px;color:#9EA1CC;display:grid;gap:6px}
+.rodape a{color:#fff;text-decoration:none}
+.rodape .ideia{margin-top:12px;font-size:11.5px;color:#6F72A8}
+
+/* whatsapp flutuante */
+.wa-float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 10px 26px -6px rgba(0,0,0,.45);text-decoration:none}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-float::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--wa);animation:pulso 2.2s ease-out infinite}
+@keyframes pulso{from{opacity:.8;transform:scale(.9)}to{opacity:0;transform:scale(1.35)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}html{scroll-behavior:auto}}
+
+/* ---------- tablet/desktop ---------- */
+@media (min-width:768px){
+  .wrap{padding:0 32px}
+  .topo nav{display:flex;gap:22px}
+  .topo nav a{font:700 14px/1 var(--body);color:#fff;text-decoration:none}
+  .topo nav a:hover{color:var(--amarelo)}
+  .topo a.tel{font-size:15px}
+  .hero{padding:80px 0 0}
+  .marca{max-width:720px;margin-top:30px}
+  .botoes{grid-template-columns:auto auto;justify-content:center;max-width:none}
+  .botoes .cta{width:auto;padding:18px 30px}
+  .botoes .cta-2{padding:0 24px}
+  .listras{margin-top:72px}
+  section{padding:84px 0}
+  .cats{grid-template-columns:repeat(5,1fr);gap:14px}
+  .cat{padding:22px 18px 18px}
+  .cat h3{font-size:16.5px}
+  .cat p{font-size:13.5px}
+  .showroom .wrap.split{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:none;padding:0}
+  .showroom .foto{height:auto;min-height:520px}
+  .showroom .foto img{position:absolute;inset:0}
+  .showroom .foto::after{background:linear-gradient(90deg,transparent 60%,var(--indigo-950) 100%)}
+  .showroom .txt{margin:0;padding:84px 56px;align-self:center;max-width:620px}
+  .clube .topo-clube{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .eletricista{margin:0}
+  .clube .baixo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start;margin-top:40px}
+  .beneficios{margin-top:0}
+  .entrar{margin-top:0;padding:32px}
+  .lojas{grid-template-columns:1fr 1fr}
+  .loja img{height:260px}
+  .dentro{margin:18px 0 0;padding:0;overflow:visible}
+  .dentro figure{flex:1 1 0;aspect-ratio:4/3}
+}
+
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <span class="local"><i></i>Campo Mourão · PR</span>
+    <nav aria-label="Seções">
+      <a href="#produtos">Produtos</a><a href="#showroom">Iluminação</a><a href="#clube">Clube do Eletricista</a><a href="#lojas">Lojas</a>
+    </nav>
+    <a class="tel" href="tel:+554435256668">(44) 3525-6668</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO institucional: a marca no centro, com brilho e o raio verde saindo da seta -->
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">Materiais elétricos e iluminação</p>
+    <h1 class="marca">
+      <img src="img/logo-grande.webp" alt="Nacional Materiais Elétricos" width="1200" height="311" fetchpriority="high">
+      <span class="brilho" aria-hidden="true"></span>
+    </h1>
+    <p class="slogan"><mark>Iluminando</mark> o seu caminho!</p>
+    <p class="sub"><b>2 lojas em Campo Mourão</b> com tudo em material elétrico e iluminação, e orçamento direto no WhatsApp.</p>
+    <div class="botoes">
+      <a class="cta js-wa" data-msg="Olá! Vim pelo site e quero um orçamento." href="https://wa.me/5544991281989" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        Pedir orçamento no WhatsApp
+      </a>
+      <a class="cta-2" href="#clube">Sou eletricista <b>→ Clube</b></a>
+    </div>
+  </div>
+  <div class="listras" aria-hidden="true"></div>
+</section>
+
+<!-- FAIXA -->
+<div class="faixa">
+  <div class="wrap">
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 21h18M5 21V8l7-5 7 5v13"/></svg>2 lojas em Campo Mourão</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M1 3h15v13H1zM16 8h4l3 3v5h-7"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>Faz entrega</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>Recicla lâmpadas usadas</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Orçamento no WhatsApp</li>
+    </ul>
+  </div>
+</div>
+
+<!-- PRODUTOS -->
+<section id="produtos">
+  <div class="wrap">
+    <p class="kicker">Tudo em um lugar só</p>
+    <h2>O que você <mark>encontra</mark> aqui</h2>
+    <p class="lead">Do eletricista que está tocando a obra a quem só precisa trocar um chuveiro: a Nacional tem o material e alguém que entende pra te atender.</p>
+    <div class="cats">
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de fios e cabos." href="#">
+        <img class="prod" src="img/produtos/fios.jpg" alt="" width="520" height="520" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 7c4 0 4 10 9 10s5-10 9-10"/><path d="M3 12h2M19 12h2"/></svg></span>
+        <h3>Fios e cabos</h3><p>Flexíveis, PP, rígidos e de rede, por metro ou rolo.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de disjuntores e quadros." href="#">
+        <img class="prod" src="img/produtos/disjuntores.jpg" alt="" width="520" height="520" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h3v4H8zM13 8h3v4h-3zM8 16h8"/></svg></span>
+        <h3>Quadros e disjuntores</h3><p>Proteção, DR, DPS e quadros de distribuição.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de tomadas e interruptores." href="#">
+        <img class="prod" src="img/gmn/prod-tomadas.jpg" alt="" width="640" height="853" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="9.5" cy="12" r="1"/><circle cx="14.5" cy="12" r="1"/></svg></span>
+        <h3>Tomadas e interruptores</h3><p>Linhas modernas e de acabamento para toda a casa.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de iluminação." href="#">
+        <img class="prod" src="img/gmn/prod-iluminacao.jpg" alt="" width="640" height="853" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>
+        <h3>Iluminação e LED</h3><p>Lâmpadas, luminárias, perfis, refletores e lustres.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de chuveiro/aquecimento." href="#">
+        <img class="prod" src="img/gmn/prod-chuveiros.jpg" alt="" width="640" height="853" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M4 4h6a6 6 0 0 1 6 6v1"/><path d="M12 11h8l-1 3h-6z"/><path d="M14 17v1M16.5 17.5v1M19 17v1M15 21v.5M18 21v.5"/></svg></span>
+        <h3>Chuveiros e aquecimento</h3><p>Chuveiros, torneiras elétricas e resistências.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de motores/material industrial." href="#">
+        <img class="prod" src="img/produtos/motores.jpg" alt="" width="520" height="520" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></span>
+        <h3>Motores e linha industrial</h3><p>Motores, contatores, comandos e automação.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de eletrodutos e conexões." href="#">
+        <img class="prod" src="img/produtos/eletrodutos.jpg" alt="" width="520" height="520" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 8h8a4 4 0 0 1 4 4v9M3 13h6a1 1 0 0 1 1 1v7"/></svg></span>
+        <h3>Eletrodutos e conexões</h3><p>Tubos, caixas, curvas e tudo da infraestrutura.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de ferramentas." href="#">
+        <img class="prod" src="img/gmn/prod-ferramentas.jpg" alt="" width="640" height="853" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span>
+        <h3>Ferramentas e acessórios</h3><p>Alicates, testadores, fitas, abraçadeiras e EPI.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de câmeras e segurança eletrônica." href="#">
+        <img class="prod" src="img/gmn/prod-cameras.jpg" alt="" width="640" height="1138" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h12l3-2v10l-3-2H3z"/><path d="M7 13v4H4"/><circle cx="9" cy="10" r="1.5"/></svg></span>
+        <h3>Câmeras e segurança</h3><p>Câmeras, videoporteiros e interfones Intelbras.</p>
+      </a>
+      <a class="cat js-wa" data-msg="Olá! Quero orçamento de extensões e enroladores." href="#">
+        <img class="prod" src="img/gmn/prod-enroladores.jpg" alt="" width="640" height="853" loading="lazy">
+        <span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="7"/><circle cx="11" cy="12" r="2.5"/><path d="M18 12h3v6"/></svg></span>
+        <h3>Extensões e enroladores</h3><p>Filtros de linha, extensões e enroladores de cabo.</p>
+      </a>
+    </div>
+    <p class="cats-nota">Não achou o que procura? <a class="js-wa" data-msg="Olá! Vocês têm este produto? " href="#">Mande a foto ou a lista no WhatsApp</a>.</p>
+  </div>
+</section>
+
+<!-- SHOWROOM LOJA 2 -->
+<section class="showroom" id="showroom">
+  <div class="wrap split">
+    <div class="foto"><img src="img/loja2-interior.jpg" alt="Interior da Loja 2 da Nacional, com expositores de produtos e o mezanino do showroom" width="1400" height="1050" loading="lazy" style="object-position:center 40%"></div>
+    <div class="wrap txt">
+      <p class="kicker">Loja 2 · Showroom</p>
+      <h2>Veja a luz <span style="color:var(--amarelo)">acesa</span> antes de levar.</h2>
+      <p class="lead">No andar de cima da Loja 2 tem um showroom de iluminação pra você escolher lustre, pendente e luminária vendo como fica de verdade.</p>
+      <ul class="lista">
+        <li>Ideias pra sala, cozinha, área gourmet e fachada</li>
+        <li>Ajuda pra escolher temperatura de cor e potência</li>
+        <li>Iluminação decorativa e técnica no mesmo lugar</li>
+      </ul>
+      <a class="cta js-wa" data-msg="Olá! Quero saber mais sobre o showroom de iluminação da Loja 2." href="#">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+        Quero ver o showroom
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAS -->
+<div class="marcas">
+  <div class="wrap">
+    <p>Marcas que você encontra aqui</p>
+    <div class="trilho">
+      <span>Tigre</span><span>WEG</span><span>Legrand</span><span>Lorenzetti</span><span>Fame</span><span>Tramontina</span><span>Foxlux</span><span>Margirius</span><span>Taschibra</span><span>Zagonel</span>
+    </div>
+  </div>
+</div>
+
+<!-- CLUBE DO ELETRICISTA (parceria)  ⚠ confirmar regras com a loja — ver README -->
+<section class="clube" id="clube">
+  <div class="wrap">
+    <div class="topo-clube">
+      <div>
+        <p class="kicker">Parceria para profissionais</p>
+        <h2>Clube do Eletricista <span style="color:var(--amarelo)">Nacional</span></h2>
+        <p class="lead">Você vive da elétrica? Então a Nacional quer você como parceiro. É só entrar pelo botão e você passa a comprar com condição de profissional nas duas lojas.</p>
+      </div>
+      <!-- mascote do clube (caricatura I.A com a logo oficial) montado na foto real do balcão da Loja 1 -->
+      <figure class="eletricista">
+        <img id="foto-eletricista" src="img/eletricista-caricatura-loja.jpg" alt="Mascote eletricista da Nacional, em caricatura, dentro da loja mostrando a carteirinha do Clube do Eletricista" width="760" height="950" loading="lazy">
+        <figcaption><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Membro do clube</figcaption>
+      </figure>
+    </div>
+
+    <div class="baixo">
+      <div class="beneficios">
+        <div class="ben destaque"><span class="num">1</span><div><h3>Lista de ofertas toda semana</h3><p>Todo membro recebe no WhatsApp a lista de produtos em oferta da semana.</p></div></div>
+        <div class="ben"><span class="num">2</span><div><h3>Condição de profissional</h3><p>Preço diferenciado pra você fechar o orçamento com margem.</p></div></div>
+        <div class="ben"><span class="num">3</span><div><h3>Pedido separado pelo WhatsApp</h3><p>Mande a lista, a equipe separa e você só passa pra retirar.</p></div></div>
+        <div class="ben"><span class="num">4</span><div><h3>Suporte técnico de verdade</h3><p>Ajuda pra escolher o material certo pra cada instalação.</p></div></div>
+      </div>
+
+      <div class="entrar">
+        <h3>Entrar no clube</h3>
+        <p>É grátis. Clique no botão, entre no Clube do Eletricista pelo WhatsApp e comece a receber a lista de ofertas toda semana.</p>
+        <a class="cta" id="link-clube" href="https://wa.me/5544991281989" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+          Quero entrar no clube
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOJAS -->
+<section id="lojas">
+  <div class="wrap">
+    <p class="kicker">Duas lojas, perto de você</p>
+    <h2>Estamos em <mark>Campo Mourão.</mark></h2>
+    <div class="lojas">
+      <article class="loja">
+        <img src="img/gmn/loja1-fachada.jpg" alt="Fachada da Loja 1 da Nacional, no Centro" width="1400" height="788" loading="lazy">
+        <div>
+          <h3>Loja 1 · Centro</h3>
+          <p>Av. Capitão Índio Bandeira, 2261 – Centro<br>Seg a sex 8h–18h · Sáb 8h–12h</p>
+          <a href="https://maps.google.com/?cid=2268328097993201257" target="_blank" rel="noopener">Como chegar →</a>
+        </div>
+      </article>
+      <article class="loja">
+        <img src="img/loja2-fachada.jpg" alt="Fachada da Loja 2 da Nacional, prédio azul de dois andares" width="900" height="1200" loading="lazy" style="object-position:center 30%">
+        <div>
+          <h3>Loja 2 · Showroom de iluminação</h3>
+          <p>Av. Manoel Mendes de Camargo, 710<br>Campo Mourão – PR</p>
+          <a href="https://maps.google.com/?cid=7699122966352016743" target="_blank" rel="noopener">Como chegar →</a>
+        </div>
+      </article>
+    </div>
+    <div class="dentro" aria-label="Fotos de dentro da Loja 1">
+      <figure><img src="img/gmn/dentro-balcao.jpg" alt="Balcão de atendimento da Loja 1 com a logo da Nacional na parede" width="900" height="1600" loading="lazy"></figure>
+      <figure><img src="img/gmn/dentro-corredor.jpg" alt="Corredor da Loja 1 com prateleiras de materiais elétricos" width="900" height="1600" loading="lazy"></figure>
+      <figure><img src="img/gmn/dentro-intelbras.jpg" alt="Prateleira com câmeras e videoporteiros Intelbras" width="1200" height="675" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- CTA FINAL + RODAPÉ -->
+<footer class="final">
+  <div class="wrap">
+    <p class="kicker">Iluminando o seu caminho!</p>
+    <h2>A sua obra liga<br><em>aqui.</em></h2>
+    <p class="lead">Orçamento rápido pelo WhatsApp ou visite uma das nossas lojas em Campo Mourão.</p>
+    <a class="cta js-wa" data-msg="Olá! Vim pelo site e quero um orçamento." href="#">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+      Pedir orçamento no WhatsApp
+    </a>
+    <div class="rodape">
+      <strong style="color:#fff">Nacional Materiais Elétricos</strong>
+      <span>Loja 1: Av. Capitão Índio Bandeira, 2261 – Centro · Loja 2: Av. Manoel Mendes de Camargo, 710 · Campo Mourão – PR</span>
+      <span><a href="tel:+554435256668">(44) 3525-6668</a> · <a href="https://wa.me/5544991281989">(44) 99128-1989</a> · <a href="https://nacionalmateriaiseletricos.com.br" target="_blank" rel="noopener">nacionalmateriaiseletricos.com.br</a></span>
+      <span class="ideia">Feito por Idéia Comunicação</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float js-wa" data-msg="Olá! Vim pelo site da Nacional." href="https://wa.me/5544991281989" target="_blank" rel="noopener" aria-label="Falar com a Nacional no WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.4 1.7 6.3L3.2 29l7.3-1.9c1.8 1 3.8 1.5 5.9 1.5 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.2c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.3 1.1 1.2-4.2-.3-.4a10.5 10.5 0 1 1 9.2 5.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script>
+(function(){
+  var WA = '5544991281989';
+  function link(txt){ return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(txt); }
+
+  // todos os botões de WhatsApp com mensagem pronta
+  [].forEach.call(document.querySelectorAll('.js-wa'), function(a){
+    a.href = link(a.getAttribute('data-msg') || 'Olá! Vim pelo site da Nacional.');
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+
+  var calmo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // cards de categoria: o ícone abre e vira a foto do produto quando entram na tela
+  var cats = [].slice.call(document.querySelectorAll('.cat'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        var el = e.target, i = cats.indexOf(el) % 4;
+        clearTimeout(el._t);
+        if(e.isIntersecting) el._t = setTimeout(function(){ el.classList.add('vivo'); }, calmo ? 0 : 250 + i*160);
+        else el.classList.remove('vivo');
+      });
+    }, {threshold:.6});
+    cats.forEach(function(c){ io.observe(c); });
+  } else cats.forEach(function(c){ c.classList.add('vivo'); });
+
+  // link do clube: colar aqui o link do grupo/comunidade do WhatsApp quando a loja passar
+  var CLUBE_LINK = '';
+  document.getElementById('link-clube').href = CLUBE_LINK ||
+    link('Olá! Quero entrar no Clube do Eletricista da Nacional e receber a lista de ofertas da semana.');
+})();
+</script>
+</body>
+</html>
